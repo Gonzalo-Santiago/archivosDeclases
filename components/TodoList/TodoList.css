@@ -1,0 +1,126 @@
+/* === CONTENEDOR PRINCIPAL === */
+.todo-container {
+  width: 100%;
+  max-width: 420px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* === TÍTULO === */
+.todo-title {
+  text-align: center;
+  font-size: 1.6rem;
+  color: #1e1e1e;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+/* === FORMULARIO === */
+.todo-form {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 10px;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  font-size: 15px;
+  background-color: #f5f5f5;
+  transition: all 0.3s ease;
+}
+
+.todo-input:focus {
+  border-color: #3b82f6;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* === BOTÓN DE AGREGAR === */
+.todo-add-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f6a53b, #ebde25);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.todo-add-btn:hover {
+  background: linear-gradient(135deg, #aeb7ca, #1dd81d);
+  transform: translateY(-1px);
+}
+
+/* === LISTA DE TAREAS === */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9fafb;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  transition: background 0.25s ease;
+}
+
+.todo-item:hover {
+  background-color: #eff6ff;
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 15px;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+/* ✅ Tarea completada */
+.completed .todo-text {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* === ACCIONES === */
+.todo-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #6b7280;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.icon-btn:hover {
+  transform: scale(1.2);
+}
+
+/* ✅ Íconos específicos */
+.icon-btn.checked {
+  color: #10b981; /* verde */
+}
+
+.icon-btn.delete:hover {
+  color: #ef4444; /* rojo */
+}
